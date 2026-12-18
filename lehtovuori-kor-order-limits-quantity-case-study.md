@@ -2,7 +2,7 @@
 
 Most Shopify stores run several apps at once. A purchase limit app, an upsell app, a reviews app and a theme script can all listen to the same Add to Cart button. When they work together, shoppers never notice. When they don't, a single click can turn into a loop that stops customers from reaching checkout.
 
-That was the situation Lehtovuori Oy brought to us. In this case study, we explain how the MageComp Support Team worked with Lehtovuori to investigate a Shopify app compatibility concern between [KOR Order Limits Quantity] **https://apps.shopify.com/purchase-limit** and Selleasy (LB Upsell), and why close collaboration matters when Shopify app troubleshooting involves more than one app.
+That was the situation Lehtovuori Oy brought to us. In this case study, we explain how the MageComp Support Team worked with Lehtovuori to investigate a Shopify app compatibility concern between **[KOR Order Limits Quantity](url)** and Selleasy (LB Upsell), and why close collaboration matters when Shopify app troubleshooting involves more than one app.
 
 ## About Lehtovuori
 
