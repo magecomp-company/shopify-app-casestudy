@@ -1,6 +1,4 @@
 # Lehtovuori Case Study: KOR Order Limits Quantity App Compatibility & Technical Support
- # Lehtovuori Case Study: KOR Order Limits Quantity App Compatibility & Technical Support
-
 ![Lehtovuori Case Study – KOR Order Limits Quantity App Compatibility and Technical Support](lehtovuori-kor-order-limits-case-study.webp)
 Most Shopify stores run several apps at once. A purchase limit app, an upsell app, a reviews app and a theme script can all listen to the same Add to Cart button. When they work together, shoppers never notice. When they don't, a single click can turn into a loop that stops customers from reaching checkout.
  
